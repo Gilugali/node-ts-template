@@ -1,0 +1,65 @@
+# Nodejs, Typescript starter
+
+## Built with
+
+- [x] Typescript
+- [X] MongoDB
+- [x] Express
+
+## Features
+
+- [x] Authentication
+- [x] Emails
+- [X] Cors
+- [X] Module Based Folder structure
+- [X] Documentation 
+- [X] Docker
+
+
+## Clone the repo
+
+```bash
+git clone https://github.com/Mutesa-Cedric/node-ts-starter.git
+```
+
+## Install
+
+with npm :
+
+```bash
+
+npm install
+
+```
+
+with yarn :
+
+```bash
+
+yarn install
+
+```
+
+## Run
+
+```bash
+yarn dev
+```
+
+or
+
+```bash
+ npm run dev
+```
+
+## Build
+
+```bash
+yarn build
+```
+
+or
+```bash
+npm run build
+```
+
